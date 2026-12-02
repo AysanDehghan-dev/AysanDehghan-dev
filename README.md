@@ -2,18 +2,15 @@
   <img src="./assets/banner.svg" width="100%" alt="Aysan Dehghan, Data Engineer and founder of AI Business OS. Name drawn as a colourful heatmap, with a SQL query whose result is: Aysan Dehghan | Data Engineer | AI Business OS (founder) | SQL, Python, ETL, BI">
 </div>
 
-### Hi, I'm Aysan 👋
+### Hi, I'm Aysan
 
-I'm a **Data Engineer**: I design databases, build data pipelines and turn raw data into dashboards people actually use.
-I also run an **electrical & construction business** in France: switchboards, job sites, quotes and invoices.
-I know how much office work eats a small company's week, so I'm putting both worlds together:
+I'm a data engineer. I build databases and data pipelines, and I like turning messy data into charts that people can read.
 
-**⚡ AI Business OS: an AI team that does the office work, while you stay in control.**
+I also run an electrical and construction company in France, so every week I see how much time a small business loses on quotes, invoices and paperwork. That's why I'm building **AI Business OS**: a team of AI agents that takes care of the office work, where nothing goes out without your approval.
 
-- 🗄️ **Data engineering**: SQL & PostgreSQL, Python & pandas, ETL pipelines
-- 📊 **Analytics**: dashboards with Tableau and Power BI
-- 🤖 **AI**: multi-agent workflows with Claude and MCP, with human approval built in
-- 🏗️ **Field experience**: I build for small businesses because I run one
+<p align="center">
+  <img src="./assets/pixel-logo.svg" width="150" alt="Pixel-art logo: a rising bar chart with an AI sparkle">
+</p>
 
 <img src="./assets/about.svg" width="100%" alt="About me, as a data pipeline. Extract: the job site, my electrical and construction business. Transform: data engineering with Python, pandas, SQL, ETL, Tableau and Power BI. Load: AI Business OS, an AI team for small businesses.">
 
@@ -23,14 +20,14 @@ I know how much office work eats a small company's week, so I'm putting both wor
 <summary><b>More about AI Business OS</b></summary>
 <br>
 
-- 🧠 **AI Director**: reads your request and hands it to the right agent
-- 🤖 **AI agents**: accounting, assistant, marketing, sales and project manager
-- ✅ **Human approval**: nothing is sent or published until you say yes
-- 🔐 **Secure by design**: MFA sign-in, and each company's data kept apart
-- 🌍 **Bilingual**: the whole interface in English and French
-- 🛠️ **Built with**: Python, FastAPI, PostgreSQL, React, TypeScript, Tailwind CSS and Claude (MCP)
+- An AI Director reads each request and passes it to the right agent
+- Agents for accounting, admin assistance, marketing, sales and project management
+- Every action waits for a person to approve it
+- MFA sign-in, and each company's data is kept separate
+- The whole interface works in English and French
+- Python, FastAPI, PostgreSQL, React, TypeScript, Tailwind CSS and Claude (MCP)
 
-🔒 The code is private while the product is in development.
+The code is private while the product is in development.
 
 </details>
 
